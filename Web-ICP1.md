@@ -17,5 +17,7 @@
 ![](https://github.com/Meghanasridhar/Web/blob/b206a03c4f86de29b2c01ddf3bf9cf4c1609674c/Documentation/source.png)
 ### i have written sample html code and respective output is as follows:
 ![](https://github.com/Meghanasridhar/Web/blob/b206a03c4f86de29b2c01ddf3bf9cf4c1609674c/Documentation/output.png)
+## FORKING ANGULAR REPOSITORY
+![](https://github.com/Meghanasridhar/Web/blob/0259f80b3052f7ed8fc94c29fc555eea17fa16ad/Documentation/Fork.png)
 
 
